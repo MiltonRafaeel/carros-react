@@ -1,8 +1,25 @@
+import './styles.css';
 import Header from "../../Header";
+import SearchBar from '../../SearchBar';
 
 export default function Catalog() {
 
     return (
-        <Header />
+        <>
+            <Header />
+            <main className="ct-catalog-main">
+                <section id="ct-catalog-section">
+                    
+                    <div className="ct-search-bar-container">
+                       <SearchBar />
+                    </div>
+
+                    <div className="ct-catalog-cards-container">
+                        <div>Teste</div>
+                    </div>
+
+                </section>
+            </main>
+        </>
     );
 }
